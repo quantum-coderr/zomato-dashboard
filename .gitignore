@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+
+# data is on Kaggle, link in the README
+data/
+
+# tableau temp files and my old copy
+*.twbr
+dashboard/Restaurant Sales Dashboard - Zomato Orders.twbx
